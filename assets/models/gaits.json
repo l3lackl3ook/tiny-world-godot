@@ -1,0 +1,47 @@
+{
+ "chan": {
+  "walk": 2.143
+ },
+ "ed": {
+  "walk": 2.885
+ },
+ "jin": {
+  "walk": 2.101
+ },
+ "mai": {
+  "run": 8.511,
+  "walk": 3.423
+ },
+ "malee": {
+  "walk": 2.143
+ },
+ "maliwan": {
+  "walk": 2.06
+ },
+ "ping": {
+  "walk": 2.53
+ },
+ "roach": {
+  "run": 11.457,
+  "walk": 3.159
+ },
+ "roach_king": {
+  "run": 11.457,
+  "walk": 3.159
+ },
+ "som": {
+  "walk": 1.518
+ },
+ "spider": {
+  "run": 9.074,
+  "walk": 2.642
+ },
+ "tik": {
+  "run": 8.511,
+  "walk": 4.058
+ },
+ "worker": {
+  "run": 8.511,
+  "walk": 4.058
+ }
+}
